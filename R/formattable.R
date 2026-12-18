@@ -487,7 +487,8 @@ render_html_matrix.formattable <- function(x, ...) {
 #' @param format The output format: html, markdown or pandoc?
 #' @param align The alignment of columns: a character vector consisting
 #' of `'l'` (left), `'c'` (center), and/or `'r'` (right).
-#' By default, all columns are right-aligned.
+#' If omitted, use the named `align` setting stored by [formattable()].
+#' Columns default to right alignment when no setting is stored.
 #' @param ... additional parameters to be passed to [knitr::kable()].
 #' @param digits The number of significant digits to be used for numeric
 #'     and complex values.
@@ -546,6 +547,11 @@ format_table <- function(x, formatters = list(),
                          digits = getOption("digits"),
                          table.attr = 'class="table table-condensed"') {
   check_installed("knitr")
+
+  if (missing(align) && is.formattable(x)) {
+    args <- attr(x, "formattable", exact = TRUE)$format
+    if ("align" %in% names(args)) align <- args[["align"]]
+  }
 
   format <- match.arg(format)
   mat <- render_html_matrix(x, formatters, digits)

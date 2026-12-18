@@ -218,6 +218,17 @@ test_that("render_html_matrix", {
     dimnames = list(c("1", "2"), c("a", "b", "c", "d"))))
 })
 
+test_that("format_table respects stored alignment and explicit overrides", {
+  skip_if_not_installed("knitr")
+  df <- data.frame(a = 1:2, b = 3:4, c = 5:6)
+  align <- c("l", "l", "r")
+  tab <- formattable(df, align = align)
+
+  expect_identical(format_table(tab), format_table(df, align = align))
+  expect_identical(format_table(tab, align = "r"), format_table(df, align = "r"))
+  expect_identical(format_table(formattable(df)), format_table(df, align = "r"))
+})
+
 test_that("formattable.data.frame", {
   withr::local_seed(20210317)
 
