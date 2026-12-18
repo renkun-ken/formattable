@@ -36,7 +36,8 @@ Area formatter is specified in the form of
 
 \item{align}{The alignment of columns: a character vector consisting
 of \code{'l'} (left), \code{'c'} (center), and/or \code{'r'} (right).
-By default, all columns are right-aligned.}
+If omitted, use the named \code{align} setting stored by \code{\link[=formattable]{formattable()}}.
+Columns default to right alignment when no setting is stored.}
 
 \item{...}{additional parameters to be passed to \code{\link[knitr:kable]{knitr::kable()}}.}
 
