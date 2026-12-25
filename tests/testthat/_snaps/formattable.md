@@ -20,9 +20,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> id </th>
-         <th style="text-align:right;"> name </th>
-         <th style="text-align:right;"> value </th>
+         <th scope="col" style="text-align:right;"> id </th>
+         <th scope="col" style="text-align:right;"> name </th>
+         <th scope="col" style="text-align:right;"> value </th>
         </tr>
        </thead>
       <tbody>
@@ -38,9 +38,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -103,9 +103,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -167,8 +167,8 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -221,9 +221,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -285,9 +285,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -349,9 +349,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
@@ -413,9 +413,9 @@
       <table class="table table-condensed">
        <thead>
         <tr>
-         <th style="text-align:right;"> a </th>
-         <th style="text-align:right;"> b </th>
-         <th style="text-align:right;"> c </th>
+         <th scope="col" style="text-align:right;"> a </th>
+         <th scope="col" style="text-align:right;"> b </th>
+         <th scope="col" style="text-align:right;"> c </th>
         </tr>
        </thead>
       <tbody>
